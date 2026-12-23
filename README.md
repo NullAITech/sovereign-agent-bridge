@@ -2,7 +2,7 @@
 
 Zero-dependency multi-agent communication bridge, 3-way dialectic consensus engine, distributed mutex lock coordinator, dead-man heartbeat watchdog, and Model Context Protocol (MCP) server built on the Python Standard Library.
 
-- **Repository**: `https://github.com/1nc0gn30/sovereign-agent-bridge` (`https://github.com/NullAITech/sovereign-agent-bridge`)
+- **Repository**: `https://github.com/NullAITech/sovereign-agent-bridge` (`https://github.com/NullAITech/sovereign-agent-bridge`)
 - **Local Workstation Port**: `http://127.0.0.1:8102`
 - **Runtime**: Python 3.9+ (zero external runtime dependencies) + Node.js launcher (`bin/sovereign-bridge.js`)
 - **License**: MIT (100% open-access, zero paywalls)
@@ -35,7 +35,7 @@ Zero-dependency multi-agent communication bridge, 3-way dialectic consensus engi
 ## Installation & Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/sovereign-agent-bridge.git
+git clone https://github.com/NullAITech/sovereign-agent-bridge.git
 cd sovereign-agent-bridge
 pip install -e .
 ```
@@ -149,7 +149,7 @@ python3 -m pytest -q
 
 ## Attribution & Support
 
-Engineered by **Neal Frazier Tech** (`@1nc0gn30`, [github.com/1nc0gn30/sovereign-agent-bridge](https://github.com/1nc0gn30/sovereign-agent-bridge)) • [NullAI Platform](https://nullai.tech) • Cataloged in [Zoth Studio](https://zoth.nullai.tech).
+Engineered by **Neal Frazier Tech** (`@1nc0gn30`, [github.com/NullAITech/sovereign-agent-bridge](https://github.com/NullAITech/sovereign-agent-bridge)) • [NullAI Platform](https://nullai.tech) • Cataloged in [Zoth Studio](https://zoth.tech).
 
 - 100% Free & Open Access — Zero paywalls, zero login gates.
 - Optional support: [Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
@@ -172,6 +172,6 @@ sovereign-agent-bridge --help     # exit 0
 sovereign-agent-bridge --json     # exit 0
 ```
 
-**Zoth Studio route.** https://zoth.nullai.tech/tools/sovereign-agent-bridge
+**Zoth Studio route.** https://zoth.tech/tools/sovereign-agent-bridge
 
 _Verified 2026-11-15 across the three install surfaces (`/usr/local/bin`, `~/.local/bin`, `zoth-os/config/includes.chroot/usr/local/bin`)._
